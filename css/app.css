@@ -15,12 +15,48 @@ body {
 
 .title {
     color: #fff;
+    font-family: "Sigmar", sans-serif;
+    text-transform: uppercase;
+}
+.intro-title {
+    text-align:center;
+    margin: 0 30px;
 }
 
 .text {
     color: #fff;
+    font-family: "DM Sans", sans-serif;
+}
+.intro-text {
+    text-align:center;
+    margin: 0 34px;
 }
 .card {
     background-image:url("/assets/img/background.png");
     background-size: cover;
+}
+
+section{
+    width: 80%;
+    margin: 30px auto;
+}
+
+button {
+    border-radius: 12px;
+    border: none;
+    width: 75%;
+    height: 40px;
+    display: block;
+    margin: 10px auto;
+    font-size: 16px;
+}
+
+i {
+  margin-right: 10px;
+}
+
+.open-btn {
+    background-color: #5865f2;
+    color: white;
+    font-family: "DM Sans", sans-serif;
 }

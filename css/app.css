@@ -8,3 +8,19 @@ img {
     max-width: 100%;
     display: block;
 }
+
+body {
+    background-color: #191d7b;
+}
+
+.title {
+    color: #fff;
+}
+
+.text {
+    color: #fff;
+}
+.card {
+    background-image:url("/assets/img/background.png");
+    background-size: cover;
+}
